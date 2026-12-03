@@ -26,3 +26,4 @@ replay_pid*
 
 src/main/resources/firebase/
 .DS_Store
+secrets.properties
